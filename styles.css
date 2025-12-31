@@ -1,0 +1,52 @@
+/* Style général */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Navbar */
+.header {
+    background-color: #14305a;
+    padding: 15px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;              /* MENU EN LIGNE */
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu li a:hover {
+    color: #ff9800;
+}
+
+/* Sections */
+.section {
+    padding: 40px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.home {
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
